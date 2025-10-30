@@ -1,0 +1,87 @@
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~ 
+.nfs*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.suo
+*.user
+*.userprefs
+*.sln.docstates
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+.env
+pip-wheel-metadata/
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints
+
+# MATLAB / Simulink
+*.asv
+*.mexa64
+*.mexmaci64
+*.mexw64
+*.mexw32
+*.mex*
+*.mlapp
+*.mltbx
+slprj/
+slbuild/
+*.slx
+*.mdl
+*_autosave.m
+*.log
+*.oct
+*.mat
+
+# C/C++ / build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
+*.a
+*.lib
+*.dylib
+
+# Logs, caches, coverage
+*.log
+*.cache
+coverage/
+htmlcov/
+
+# Misc
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.swp
+*.swo
+
+# Large data / results (uncomment if you want to ignore dataset/results folders)
+# data/
+# results/

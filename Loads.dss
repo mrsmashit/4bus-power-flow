@@ -1,0 +1,2 @@
+new load.load1 phases=3 bus1=n4 conn=Delta kV=4.16 kW=5400 pf=0.9  model=1
+~ vminpu=0.75  

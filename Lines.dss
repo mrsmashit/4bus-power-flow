@@ -1,0 +1,3 @@
+new line.line1 geometry=3wire length=2000 units=ft bus1=sourcebus bus2=n2
+
+new line.line2 bus1=n3 bus2=n4 geometry=3wire length=2500 units=ft 

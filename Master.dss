@@ -1,0 +1,36 @@
+clear
+Set DefaultBaseFrequency=60
+
+! Circuit Definition
+
+new circuit.4busYDBal   basekV=12.47 phases=3 
+~ mvasc3=200000 200000
+
+Set earthmodel=carson
+
+! Conductor Data 
+new wiredata.conductor Runits=mi Rac=0.306 GMRunits=ft GMRac=0.0244  Radunits=in Diam=0.721 normamps=530
+
+! Line Geometry Data
+new linegeometry.3wire nconds=3 nphases=3
+~ cond=1 wire=conductor units=ft x=-4   h=28 
+~ cond=2 wire=conductor units=ft x=-1.5 h=28 
+~ cond=3 wire=conductor units=ft x=3    h=28 
+
+! Line Data
+redirect Lines.dss
+
+! Transformer Data
+redirect Transformers.dss 
+
+! Load Data
+redirect Loads.dss  
+
+set voltagebases=[12.47, 4.16] 
+calcvoltagebases
+solve
+
+! Export results to CSV files
+export voltages
+export currents
+export powers
